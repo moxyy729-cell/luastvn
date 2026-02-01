@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E — Download & Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">lua x stvn <span>Projects</span></div>
+  <nav>
+    <a href="https://kernelos.org/">Home</a>
+    <a href="">Downloads</a>
+    <a href="https://kernelos.org/docs/">Docs</a>
+    <a href="https://kernelos.org/changelogs/">Changelogs</a>
+    <button class="btn-red">Contact</button>
+  </nav>
+</header>
+
+<main class="container">
+  <h1><span class="yellow"> MANIFASE/span> — Download & Guide</h1>
+  <p class="subtitle">
+    Enter the game's <b>AppID</b>. If a .zip with a README exists, it'll be offered first;
+    otherwise the raw .rasya-stvn. Links are short-lived.
+  </p>
+<p> TEKAN GET LINK DUA KALI</p>
+  <div class="search-box">
+  <input type="text" placeholder="Enter AppID">
+  <button onclick="redirect()">Get link</button>
+</div>
+
+<script>
+  function redirect() {
+    // 🔴 LINK TUJUAN KAMU
+    window.location.href = "https://kernelos.org/games/";
+  }
+</script>
+
+
+
+  <div id="status" class="status"></div>
+
+  <div class="actions">
+    <button class="btn-white" disabled id="downloadBtn">⬇ Download</button>
+    <button class="btn-outline" disabled id="openBtn">Open link ↗</button>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
